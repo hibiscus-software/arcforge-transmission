@@ -63,6 +63,9 @@
   LV only.
 
 ### Changed
+- **Requires Arcforge 2.9 or newer** (`[2.9.0,)`, was `[2.8.1,2.9)`): built and run against Arcforge 2.9.0, and NeoForge
+  26.3.0.37-beta to match it (Arcforge 2.9 needs it). The range has no upper bound any more, so a new Arcforge minor
+  release (e.g. 2.10) no longer stops this addon from loading.
 - The Pin Insulator's port is now shared with the Cable Termination (`MountedPort`, `MountedPortBlockEntity`): one set of
   rules for a block's port, however its conductors are mounted.
 
